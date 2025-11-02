@@ -13,7 +13,7 @@ Key Features
 * **PDF Handling:** Automatically processes PDF files by converting their first page into an image for the AI to analyze.
 * **Secure API Access:** Uses Google Colab's `Secrets` manager to securely handle the Google AI API key, preventing it from being exposed in the notebook.
 
-💻 Technology Stack
+Technology Stack
 
 * **Core Language:** Python 3
 * **AI Model:** Google Gemini 1.5 Flash
@@ -23,7 +23,7 @@ Key Features
 * **Environment:** Google Colab (Includes `files.upload` for the UI)
 
 
-🚀 Project Workflow
+Project Workflow
 
 The application operates in a simple, four-step process:
 
